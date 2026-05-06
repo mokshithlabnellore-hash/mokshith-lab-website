@@ -26,7 +26,7 @@ const Home = () => {
   const [windowWidth, setWindowWidth] = React.useState(window.innerWidth);
 
   const servicesCount = 6;
-  const testimonialsCount = 3;
+  const testimonialsCount = 6;
   const processStepsCount = 4;
 
   const getVisibleItems = () => {
@@ -319,7 +319,10 @@ const Home = () => {
               {[
                 { name: 'Ravi Sharma', loc: 'Hyderabad', text: 'Very reliable and fast service. Reports are always accurate.', img: 'https://i.pravatar.cc/150?u=ravi' },
                 { name: 'Anjali Mehta', loc: 'Bangalore', text: 'Home collection is so convenient. Highly recommend Mokshith Lab.', img: 'https://i.pravatar.cc/150?u=anjali' },
-                { name: 'Karthik Rao', loc: 'Chennai', text: 'User-friendly website and quick report delivery.', img: 'https://i.pravatar.cc/150?u=karthik' }
+                { name: 'Karthik Rao', loc: 'Chennai', text: 'User-friendly website and quick report delivery.', img: 'https://i.pravatar.cc/150?u=karthik' },
+                { name: 'Siva Krishna', loc: 'Nellore', text: 'Professional staff and very clean laboratory. The report turnaround is impressive.', img: 'https://i.pravatar.cc/150?u=siva' },
+                { name: 'Priya Reddy', loc: 'Vijayawada', text: 'Affordable prices and highly accurate diagnostics. Best lab in the city.', img: 'https://i.pravatar.cc/150?u=priya' },
+                { name: 'Arjun Das', loc: 'Kolkata', text: 'The digital report system is very helpful. I can access my history anytime.', img: 'https://i.pravatar.cc/150?u=arjun' }
               ].map((t, i) => (
                 <div key={i} className="testimonial-card">
                   <div className="testimonial-header">
@@ -338,7 +341,7 @@ const Home = () => {
             </div>
           </div>
           
-          <div className="carousel-dots-mobile">
+          <div className="carousel-dots">
             {[...Array(testimonialsCount - visible.testimonials + 1)].map((_, i) => (
               <span 
                 key={i} 
