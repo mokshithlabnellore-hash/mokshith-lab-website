@@ -1,0 +1,226 @@
+/* CONTACT HERO */
+.contact-hero {
+  padding: 60px 0 100px;
+  background: radial-gradient(circle at 10% 10%, rgba(255, 107, 0, 0.05) 0%, white 50%);
+}
+
+.contact-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.contact-hero-content h1 {
+  font-size: 2.8rem;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: var(--secondary);
+}
+
+.contact-hero-content h1 span { color: var(--primary); }
+
+.contact-hero-content p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  max-width: 500px;
+}
+
+.contact-quick-pills {
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+  border-top: 1px solid var(--border);
+  padding-top: 30px;
+}
+
+.contact-pill {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact-pill-icon {
+  width: 45px;
+  height: 45px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+}
+
+.contact-pill-text { display: flex; flex-direction: column; }
+.contact-pill-text strong { font-size: 0.9rem; color: var(--secondary); }
+.contact-pill-text span { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; white-space: nowrap; }
+
+.contact-hero-visual { position: relative; }
+.contact-img-mask {
+  position: relative;
+  width: 100%;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.contact-main-img { width: 100%; height: auto; display: block; }
+
+.contact-floating-stat {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  background: var(--primary);
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(255, 107, 0, 0.3);
+  border: 4px solid white;
+}
+
+.contact-floating-stat h3 { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: white; margin: 0; }
+.contact-floating-stat h2 { font-size: 1.8rem; font-weight: 900; color: white; margin: 5px 0; }
+.contact-floating-stat p { font-size: 0.75rem; font-weight: 700; margin: 0; }
+
+/* FORM & LOCATION */
+.contact-form-section { padding: 80px 0; background: var(--bg-muted); margin-top: -60px; position: relative; z-index: 10; }
+.form-location-grid { display: grid; grid-template-columns: 1fr 0.8fr; gap: 40px; align-items: start; }
+
+.contact-form-card {
+  background: var(--secondary);
+  padding: 40px;
+  border-radius: 30px;
+  color: white;
+  box-shadow: var(--shadow-xl);
+}
+
+.form-header h2 { font-size: 2rem; color: white; margin-bottom: 10px; }
+.form-header h2 span { color: var(--primary); }
+.form-header p { color: #94A3B8; margin-bottom: 30px; }
+
+.main-contact-form { display: flex; flex-direction: column; gap: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.input-group { position: relative; display: flex; align-items: center; }
+.input-icon { position: absolute; left: 15px; color: #64748B; }
+
+.input-group input, .input-group textarea {
+  width: 100%;
+  padding: 14px 15px 14px 45px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: white;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.input-group input:focus, .input-group textarea:focus { border-color: var(--primary); background: rgba(255, 255, 255, 0.08); }
+
+.btn-submit-contact {
+  background: var(--primary);
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-submit-contact:hover { background: var(--primary-hover); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255, 107, 0, 0.3); }
+
+/* INFO CARDS */
+.contact-info-cards { display: flex; flex-direction: column; gap: 20px; }
+.info-mini-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: all 0.3s;
+}
+
+.info-mini-card:hover { transform: translateX(10px); border-color: var(--primary); }
+.mini-card-icon { width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.location-icon { background: #FFF5F0; color: #FF6600; }
+.email-icon { background: #F0F7FF; color: #0070F3; }
+.clock-icon { background: #F0FFF4; color: #22C55E; }
+
+.mini-card-text h4 { font-size: 1.1rem; margin-bottom: 5px; }
+.mini-card-text p { font-size: 0.85rem; color: var(--text-muted); margin: 0; }
+.mini-card-decor-img { position: absolute; right: -10px; bottom: -10px; width: 100px; opacity: 0.1; }
+
+/* COMMITMENT BAR */
+.commitment-bar { background: #FFF9F5; padding: 50px; border-radius: 30px; display: flex; align-items: center; gap: 50px; border: 1px solid rgba(255, 107, 0, 0.1); margin: 60px 0; }
+.commitment-header { flex: 1; border-right: 1px solid #F1E4D8; padding-right: 50px; }
+.commitment-header h2 { font-size: 1.8rem; margin-bottom: 15px; }
+.commitment-header h2 span { color: var(--primary); }
+.commitment-header p { font-size: 0.95rem; color: var(--text-muted); }
+
+.commitment-features { flex: 2; display: flex; justify-content: space-between; }
+.commitment-item { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.c-icon { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.icon-orange { background: #FFF0E6; color: #FF6600; }
+.icon-blue { background: #E6F0FF; color: #0066FF; }
+.icon-green { background: #E6F9F0; color: #00B36B; }
+.icon-purple { background: #F3E6FF; color: #9933FF; }
+.c-text strong { display: block; font-size: 0.9rem; }
+.c-text span { font-size: 0.75rem; color: var(--text-muted); }
+
+/* VISIT LAB */
+.visit-lab-banner { background: var(--secondary); padding: 50px; border-radius: 30px; display: flex; align-items: center; justify-content: space-between; gap: 40px; color: white; }
+.visit-content h2 { font-size: 2.2rem; color: white; margin-bottom: 15px; }
+.visit-content h2 span { color: var(--primary); }
+.visit-content p { color: #94A3B8; margin-bottom: 25px; }
+
+.btn-white-outline { border: 2px solid white; color: white; padding: 12px 25px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s; }
+.btn-white-outline:hover { background: white; color: var(--secondary); }
+
+.map-image-wrapper { position: relative; width: 100%; max-width: 450px; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-xl); }
+.static-map-img { width: 100%; height: auto; display: block; }
+.map-pin-pulse-center { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); animation: pulse 2s infinite; }
+
+@keyframes pulse { 0% { transform: translate(-50%, -50%) scale(1); opacity: 1; } 100% { transform: translate(-50%, -50%) scale(1.5); opacity: 0; } }
+
+/* COLLECTION STRIP */
+.home-collection-strip { background: var(--primary-light); padding: 30px 50px; border-radius: 30px; display: flex; align-items: center; justify-content: space-between; gap: 30px; border: 1px solid rgba(255, 107, 0, 0.1); margin: 60px 0; }
+.scooter-visual img { height: 120px; }
+.collection-text h3 { font-size: 1.5rem; margin-bottom: 5px; }
+.collection-text h3 span { color: var(--primary); }
+.collection-text p { color: var(--text-muted); font-size: 0.95rem; }
+
+.visit-lab-section {
+  padding: 40px 0 80px;
+  margin-top: -40px;
+}
+
+.contact-home-collection-section {
+  padding: 40px 0 80px;
+  max-width: 1200px;
+  margin: -60px auto 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* RESPONSIVE CONTACT */
+@media (max-width: 1024px) {
+  .contact-hero-grid, .form-location-grid, .commitment-bar, .visit-lab-banner, .home-collection-strip { grid-template-columns: 1fr; flex-direction: column; text-align: center; }
+  .contact-hero-content p, .form-header p, .commitment-header p, .visit-content p { margin: 0 auto 2.5rem; }
+  .contact-quick-pills { justify-content: center; flex-direction: column; gap: 15px; }
+  .form-row { grid-template-columns: 1fr; }
+  .commitment-header { border-right: none; padding-right: 0; border-bottom: 1px solid var(--border); padding-bottom: 30px; }
+  .commitment-features { flex-direction: column; gap: 30px; margin-top: 30px; }
+}
